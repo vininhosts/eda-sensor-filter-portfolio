@@ -1,0 +1,27 @@
+* Precision Sensor Filter - Ngspice sample
+* First-order RC low-pass for a 3.3 V ADC input
+
+.param RIN=1k
+.param CFILT=100n
+.param VIN_STEP=3.3
+
+Vin vin 0 DC 3.3 AC 1 PULSE(0 {VIN_STEP} 0 1u 1u 2m 4m)
+Rin vin adc_in {RIN}
+Cfilt adc_in 0 {CFILT}
+Rload adc_in 0 1Meg
+
+.op
+.ac dec 40 10 1Meg
+.tran 2u 2m
+
+.control
+set noaskquit
+run
+meas ac cutoff WHEN vdb(adc_in)=-3
+meas tran vout_1tau FIND v(adc_in) AT=100u
+meas tran vout_5tau FIND v(adc_in) AT=500u
+wrdata rc_lowpass_tran.csv time v(adc_in)
+quit
+.endc
+
+.end

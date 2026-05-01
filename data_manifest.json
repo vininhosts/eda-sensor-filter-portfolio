@@ -1,0 +1,45 @@
+{
+  "project": "Precision Sensor Filter",
+  "domain": "Electronics Design and Simulation",
+  "samples": [
+    {
+      "tool": "KiCad",
+      "kind": "schematic_project",
+      "entry_file": "kicad/precision_sensor_filter.kicad_pro",
+      "core_files": [
+        "kicad/precision_sensor_filter.kicad_sch"
+      ],
+      "concepts": ["S-expression schematic", "project metadata", "analog filter", "ERC-oriented labels"]
+    },
+    {
+      "tool": "LibrePCB",
+      "kind": "project_skeleton",
+      "entry_file": "librepcb/sensor-filter-librepcb/SensorFilter.lpp",
+      "core_files": [
+        "librepcb/sensor-filter-librepcb/.librepcb-project",
+        "librepcb/sensor-filter-librepcb/project/metadata.lp",
+        "librepcb/sensor-filter-librepcb/circuit/circuit.lp",
+        "librepcb/sensor-filter-librepcb/schematics/MainSchematic/schematic.lp"
+      ],
+      "concepts": ["self-contained project directory", "S-expression files", "project metadata", "circuit organization"]
+    },
+    {
+      "tool": "Ngspice",
+      "kind": "simulation_netlist",
+      "entry_file": "simulations/ngspice/precision_sensor_filter.cir",
+      "core_files": [
+        "simulations/ngspice/expected_results.json"
+      ],
+      "concepts": ["operating point", "AC analysis", "transient analysis", "RC cutoff"]
+    },
+    {
+      "tool": "Qucs-S",
+      "kind": "schematic_simulation",
+      "entry_file": "simulations/qucs-s/precision_sensor_filter.sch",
+      "core_files": [
+        "simulations/qucs-s/README.md"
+      ],
+      "concepts": ["schematic capture", "SPICE netlisting", "AC sweep", "transient setup"]
+    }
+  ]
+}

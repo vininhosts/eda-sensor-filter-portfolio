@@ -1,0 +1,14 @@
+{
+  "circuit": "precision_sensor_filter",
+  "rin_ohms": 1000,
+  "cfilt_farads": 1e-7,
+  "time_constant_seconds": 0.0001,
+  "cutoff_hz": 1591.549431,
+  "step_final_v": 3.3,
+  "vout_at_1tau_v": 2.085616,
+  "vout_at_5tau_v": 3.277764,
+  "notes": [
+    "Values are analytical expectations for an ideal first-order RC response.",
+    "Ngspice results may differ slightly because of transient timestep choices and load resistance."
+  ]
+}

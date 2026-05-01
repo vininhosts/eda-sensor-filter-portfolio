@@ -1,0 +1,98 @@
+{
+  "project": "Precision Sensor Filter",
+  "domain": "Electronics Design and Simulation",
+  "sample_count": 4,
+  "tools": [
+    "KiCad",
+    "LibrePCB",
+    "Ngspice",
+    "Qucs-S"
+  ],
+  "samples": [
+    {
+      "tool": "KiCad",
+      "kind": "schematic_project",
+      "entry_file": "kicad/precision_sensor_filter.kicad_pro",
+      "file_count": 2,
+      "missing_files": [],
+      "empty_files": [],
+      "unbalanced_s_expression_files": [],
+      "concepts": [
+        "S-expression schematic",
+        "project metadata",
+        "analog filter",
+        "ERC-oriented labels"
+      ],
+      "issues": []
+    },
+    {
+      "tool": "LibrePCB",
+      "kind": "project_skeleton",
+      "entry_file": "librepcb/sensor-filter-librepcb/SensorFilter.lpp",
+      "file_count": 5,
+      "missing_files": [],
+      "empty_files": [],
+      "unbalanced_s_expression_files": [],
+      "concepts": [
+        "self-contained project directory",
+        "S-expression files",
+        "project metadata",
+        "circuit organization"
+      ],
+      "issues": []
+    },
+    {
+      "tool": "Ngspice",
+      "kind": "simulation_netlist",
+      "entry_file": "simulations/ngspice/precision_sensor_filter.cir",
+      "file_count": 2,
+      "missing_files": [],
+      "empty_files": [],
+      "unbalanced_s_expression_files": [],
+      "concepts": [
+        "operating point",
+        "AC analysis",
+        "transient analysis",
+        "RC cutoff"
+      ],
+      "issues": []
+    },
+    {
+      "tool": "Qucs-S",
+      "kind": "schematic_simulation",
+      "entry_file": "simulations/qucs-s/precision_sensor_filter.sch",
+      "file_count": 2,
+      "missing_files": [],
+      "empty_files": [],
+      "unbalanced_s_expression_files": [],
+      "concepts": [
+        "schematic capture",
+        "SPICE netlisting",
+        "AC sweep",
+        "transient setup"
+      ],
+      "issues": []
+    }
+  ],
+  "spice_report": {
+    "path": "simulations/ngspice/precision_sensor_filter.cir",
+    "parameters": {
+      "RIN": 1000.0,
+      "CFILT": 1.0000000000000001e-07,
+      "VIN_STEP": 3.3
+    },
+    "time_constant_seconds": 0.0001,
+    "cutoff_hz": 1591.549431,
+    "analysis_directives": {
+      "required": [
+        ".op",
+        ".ac",
+        ".tran",
+        ".control"
+      ],
+      "missing": []
+    },
+    "issues": []
+  },
+  "summary_issues": []
+}
